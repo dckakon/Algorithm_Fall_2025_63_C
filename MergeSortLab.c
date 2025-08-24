@@ -6,8 +6,8 @@ void Merge (int A[], int low, int mid, int high)
     int n1 = mid - low+1;
     int n2= high - mid;
 
-    int L[n1+1];
-    int R[n2+1];
+    int L[n1];
+    int R[n2];
     int i,j;
 
     for (i=0; i <n1;i++ ){
@@ -65,3 +65,4 @@ int main() {
 
     return 0;
 }
+
